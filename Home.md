@@ -11,15 +11,15 @@ No need to add @Configuration file and create beans that return ViewResolver, et
 
 3) the newly created Spring boot project doesn't have the following dependencies. You will have to add them by yourself in pom.xml 
 
-    <dependency>
-    <groupId>org.apache.tomcat.embed</groupId>
-    <artifactId>tomcat-embed-jasper</artifactId>
-    <scope>provided</scope>
-    </dependency>
-    <dependency>
-    <groupId>javax.servlet</groupId>
-    <artifactId>jstl</artifactId>
-    </dependency>
+    > <dependency>
+>     <groupId>org.apache.tomcat.embed</groupId>
+>     <artifactId>tomcat-embed-jasper</artifactId>
+>     <scope>provided</scope>
+>     </dependency>
+>     <dependency>
+>     <groupId>javax.servlet</groupId>
+>     <artifactId>jstl</artifactId>
+>     </dependency>
 
 That tomcat dependency is not anything from outside. Your project will still work like a spring boot project. You will still not be pressing the start/stop button to start/stop the server. You still just press the RUN button and the server will still start automatically. So why add that dependency? That dependency is already provided by Spring boot. the important thing in that dependency is <scope>provided</scope>. In our case, this scope makes sure that our jsps are served properly. 
 And that jstl dependency is important for JSTL or JSP tags or EL Expression to work inside our JSPs. 
