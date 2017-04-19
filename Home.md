@@ -12,6 +12,7 @@ No need to add @Configuration file and create beans that return ViewResolver, et
 2) If you setup viewresolver like above in application.properties file, then you will need to create folders manually at /src/main/. So you will have to create webapp folder, then WEB-INF folder, then jsp folder. Then you will place jsp files inside that jsp folder. SO in the end, your jsp files will reside in: /src/main/webapp/WEB-INF/jsp/anyname.jsp
 
 3) the newly created Spring boot project doesn't have the following dependencies. You will have to add them by yourself in pom.xml 
+
 `<dependency>`
 	`<groupId>org.apache.tomcat.embed</groupId>`
 	`<artifactId>tomcat-embed-jasper</artifactId>`
