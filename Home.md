@@ -11,7 +11,7 @@ No need to add @Configuration file and create beans that return ViewResolver, et
 
 3) the newly created Spring boot project doesn't have the following dependencies. You will have to add them by yourself in pom.xml 
 
-    > <dependency>
+>     <dependency>
 >     <groupId>org.apache.tomcat.embed</groupId>
 >     <artifactId>tomcat-embed-jasper</artifactId>
 >     <scope>provided</scope>
