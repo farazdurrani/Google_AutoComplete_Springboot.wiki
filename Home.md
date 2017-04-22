@@ -3,6 +3,7 @@ A TODO list to make a Spring Boot project to serve JSPs like Spring MVC.
 1) Setup viewresolver in application.properties file. Like this: 
 
 > spring.mvc.view.prefix: /WEB-INF/jsp/
+
 > spring.mvc.view.suffix: .jsp
 
 No need to add @Configuration file and create beans that return ViewResolver, etc. 
